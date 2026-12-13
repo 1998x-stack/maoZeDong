@@ -1,0 +1,94 @@
+{
+  "protocol": "hre/0.1",
+  "source_id": "sha256:9177b1096073ead0a8f19f0406e93afa375b7bafab01fe00f87ff899f893fddc",
+  "legacy_base": "e0a74c3056194bdc293fb6c999c9617262c4f367",
+  "works": [
+    {
+      "id": "mao-1925-class-analysis",
+      "title": "中国社会各阶级的分析",
+      "volume": 1,
+      "catalog_id": "num_2",
+      "member": "index_split_001.html"
+    },
+    {
+      "id": "mao-1927-hunan-peasant",
+      "title": "湖南农民运动考察报告",
+      "volume": 1,
+      "catalog_id": "num_3",
+      "member": "index_split_002.html"
+    },
+    {
+      "id": "mao-1928-red-power",
+      "title": "中国的红色政权为什么能够存在？",
+      "volume": 1,
+      "catalog_id": "num_4",
+      "member": "index_split_003.html"
+    },
+    {
+      "id": "mao-1928-jinggang",
+      "title": "井冈山的斗争",
+      "volume": 1,
+      "catalog_id": "num_5",
+      "member": "index_split_004.html"
+    },
+    {
+      "id": "mao-1929-party-thought",
+      "title": "关于纠正党内的错误思想",
+      "volume": 1,
+      "catalog_id": "num_6",
+      "member": "index_split_005.html"
+    },
+    {
+      "id": "mao-1930-spark",
+      "title": "星星之火，可以燎原",
+      "volume": 1,
+      "catalog_id": "num_7",
+      "member": "index_split_006.html"
+    },
+    {
+      "id": "mao-1930-against-bookishness",
+      "title": "反对本本主义",
+      "volume": 1,
+      "catalog_id": "num_8",
+      "member": "index_split_007.html"
+    },
+    {
+      "id": "mao-1937-practice",
+      "title": "实践论",
+      "volume": 1,
+      "catalog_id": "num_18",
+      "member": "index_split_017.html"
+    },
+    {
+      "id": "mao-1937-contradiction",
+      "title": "矛盾论",
+      "volume": 1,
+      "catalog_id": "num_19",
+      "member": "index_split_018.html"
+    },
+    {
+      "id": "mao-1937-liberalism",
+      "title": "反对自由主义",
+      "volume": 2,
+      "catalog_id": "num_23",
+      "member": "index_split_022.html"
+    },
+    {
+      "id": "mao-1938-protracted-war",
+      "title": "论持久战",
+      "volume": 2,
+      "catalog_id": "num_29",
+      "member": "index_split_028.html"
+    }
+  ],
+  "decision_links": [
+    {
+      "work_id": "mao-1938-protracted-war",
+      "decision_id": "D-1938-010",
+      "repository": "1998x-stack/mao-database",
+      "path": "data/decisions/010-on-protracted-war/decision.json",
+      "commit": "cbb28bdc396b3e36327f9b4bc40f2620e873e63a",
+      "status": "draft_link_only"
+    }
+  ]
+}
